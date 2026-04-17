@@ -1,0 +1,13 @@
+{
+  "servestVersion": "1.0.0",
+  "framework": "express",
+  "language": "js",
+  "architecture": "modular",
+  "srcDir": true,
+  "environment": {
+    "runtime": "node",
+    "nodeVersion": "v22.17.0"
+  },
+  "features": {},
+  "createdAt": "2026-04-17T14:57:29.186Z"
+}

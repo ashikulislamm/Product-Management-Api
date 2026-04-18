@@ -77,36 +77,14 @@ npx nodemon server.js
 | `PORT` | No | Port the server listens on. Defaults to `3000`. |
 | `MONGO_URI` | Yes | MongoDB connection string used by `src/server.js`. |
 
-## Health Check
-
-Request:
-
-```http
-GET /
-```
-
-Response:
-
-```json
-{
-	"success": true,
-	"message": "Server is running"
-}
-```
 
 ## Data Model Diagram
 
 ![Data Model](./Data_Model.png)
 
-### Relationship Summary
-
-- One category can contain many products.
-- Each product belongs to exactly one category through the `category` ObjectId reference.
-- Product queries populate the category document when listing data.
-
 ## API Testing Guide
 
-The repository includes a ready-to-import Postman collection:
+Here is a ready-to-import Postman collection:
 
 - [Product Management.postman_collection.json](Product%20Management.postman_collection.json)
 
@@ -119,10 +97,10 @@ The repository includes a ready-to-import Postman collection:
 
 ### 2. Start the server
 
-Make sure MongoDB is running locally or the `MONGO_URI` points to an accessible database.
+Create the MongoDB database and Paste the connection string in the env file and then start the development server.
 
 ```bash
-npm run dev
+npx nodemon server.js
 ```
 
 ### 3. Create a category first
